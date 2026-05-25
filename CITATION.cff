@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite the associated paper."
+title: "Topology-Aware Point Cloud Fusion via Manifold-Guided Representation Learning and Adaptive Cross-Modal Coupling"
+authors:
+  - family-names: Yu
+    given-names: Yipeng
+  - family-names: Cheng
+    given-names: Siyu
+  - family-names: Gong
+    given-names: Xiaohui
+  - family-names: Zhang
+    given-names: Yugui
+  - family-names: Li
+    given-names: Mingyang
+year: 2026
+license: MIT

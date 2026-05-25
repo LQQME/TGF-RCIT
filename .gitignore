@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Environments
+.venv/
+venv/
+env/
+
+# Data and outputs
+data/raw/
+data/processed/
+outputs/
+checkpoints/
+runs/
+wandb/
+
+# Editors and OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db

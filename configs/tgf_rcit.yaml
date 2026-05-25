@@ -1,0 +1,48 @@
+project:
+  name: tgf_rcit
+  output_dir: outputs/tgf_rcit
+  seed: 42
+
+data:
+  manifest: data/processed/manifest.csv
+  batch_size: 16
+  num_workers: 4
+  point_count: 2048
+  point_dim: 6
+  genomic_dim: 1500
+
+model:
+  point_dim: 6
+  genomic_dim: 1500
+  hidden_dim: 256
+  fusion_dim: 256
+  num_classes: 1
+  dropout: 0.15
+  point:
+    depth: 4
+    heads: 4
+    topology_dim: 32
+  genomic:
+    depth: 3
+    heads: 4
+    manifold_dim: 256
+  fusion:
+    depth: 2
+    heads: 4
+
+loss:
+  bce_weight: 1.0
+  compactness_weight: 0.25
+  separation_weight: 0.25
+  biological_weight: 0.5
+  margin: 1.0
+
+optim:
+  name: adamw
+  lr: 0.0001
+  weight_decay: 0.00001
+  epochs: 100
+  grad_clip: 1.0
+
+eval:
+  threshold: 0.5
